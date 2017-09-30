@@ -1,4 +1,4 @@
-Welcome to the D&DAO wiki!
+### Welcome to the D&DAO wiki!
 
 ![](https://i.imgur.com/aHYDfvj.png)
 
