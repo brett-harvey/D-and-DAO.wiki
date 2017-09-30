@@ -10,3 +10,7 @@ As a default, D&DAO will have 2 types of classes, Dark and Light, with 3 sub cla
 * Mage
 * Troll
 * Goblin
+
+<b> *You can view each individual class in more detail in each of their own wiki pages. </b>
+
+
