@@ -1,6 +1,6 @@
 ## Introduction
 
-![](https://i.imgur.com/ED96Zqv.png)
+![](https://i.imgur.com/FeXLozB.png)
 
 ### Potion List 
 
