@@ -9,6 +9,6 @@ Secondary Weapon: Fists
 ```
 
 ### Bio and Backstory 
-At a young age, the Swordsman was taken from his home and places in an elite academy in the high plains to be trained in the art of close quarters combat or CQC. Once graduated, The Swordsman joined the Royal Vanguard and 
+The Cave troll has lived amoungst the caverns of The Forbidden Tombs for decades, patrolling the pathways and destroying all those who dare enter. The Cave Troll is known for being dim witted and at times stubborn but makes up for it with his strength and forging abilities. His chosen weapon is his wooden club or his own fists. 
 
 ### Skill Tree
